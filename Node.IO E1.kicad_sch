@@ -1026,7 +1026,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Node.IO_1N5819HW-7:1N5819HW-7"
+		(symbol "Node.IO_1N5819HW-7-F:1N5819HW-7-F"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1046,7 +1046,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "1N5819HW-7"
+			(property "Value" "1N5819HW-7-F"
 				(at -5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1057,7 +1057,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "1N5819HW-7:SOD3715X145N"
+			(property "Footprint" "1N5819HW-7-F:SOD3715X145N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1080,7 +1080,7 @@
 					)
 				)
 			)
-			(property "Description" "Diode Schottky 40 V 1A Surface Mount SOD-123"
+			(property "Description" "Diode Schottky 1A 40V SOD123 | Diodes Inc 1N5819HW-7-F"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1128,7 +1128,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Check_prices" "https://www.snapeda.com/parts/1N5819HW-7/Diodes+Inc./view-part/?ref=eda"
+			(property "Check_prices" "https://www.snapeda.com/parts/1N5819HW-7-F/Diodes+Inc./view-part/?ref=eda"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1164,7 +1164,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/1N5819HW-7/Diodes+Inc./view-part/?ref=snap"
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/1N5819HW-7-F/Diodes+Inc./view-part/?ref=snap"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1176,7 +1176,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MP" "1N5819HW-7"
+			(property "MP" "1N5819HW-7-F"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1212,7 +1212,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "1N5819HW-7_0_0"
+			(symbol "1N5819HW-7-F_0_0"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy -1.27 0)
@@ -2287,7 +2287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Node.IO_1N5819HW-7:1N5819HW-7")
+		(lib_id "Node.IO_1N5819HW-7-F:1N5819HW-7-F")
 		(at 133.35 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -2297,7 +2297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3fede6c5-7b22-4d80-994a-c91bb54a6845")
+		(uuid "49837705-51f7-445a-a387-59bd0b9d0b6f")
 		(property "Reference" "D4"
 			(at 133.35 31.75 0)
 			(show_name no)
@@ -2308,7 +2308,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5819HW-7"
+		(property "Value" "1N5819HW-7-F"
 			(at 133.35 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2341,7 +2341,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode Schottky 40 V 1A Surface Mount SOD-123"
+		(property "Description" "Diode Schottky 1A 40V SOD123 | Diodes Inc 1N5819HW-7-F"
 			(at 133.35 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2389,7 +2389,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Check_prices" "https://www.snapeda.com/parts/1N5819HW-7/Diodes+Inc./view-part/?ref=eda"
+		(property "Check_prices" "https://www.snapeda.com/parts/1N5819HW-7-F/Diodes+Inc./view-part/?ref=eda"
 			(at 133.35 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2425,7 +2425,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/1N5819HW-7/Diodes+Inc./view-part/?ref=snap"
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/1N5819HW-7-F/Diodes+Inc./view-part/?ref=snap"
 			(at 133.35 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2437,7 +2437,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MP" "1N5819HW-7"
+		(property "MP" "1N5819HW-7-F"
 			(at 133.35 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2474,10 +2474,10 @@
 			)
 		)
 		(pin "A"
-			(uuid "db923c57-1fbb-4eea-8382-f567534c75a9")
+			(uuid "1ae47f8e-6acd-4896-8522-7bd7abbd5587")
 		)
 		(pin "C"
-			(uuid "8e928df6-2929-412b-b8d3-24553bd87cac")
+			(uuid "45ebb47e-29b6-479d-a426-3d1c6abf0478")
 		)
 		(instances
 			(project "Node.IO E1"
