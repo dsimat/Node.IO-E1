@@ -1,0 +1,109 @@
+# ================================
+# KiCad Project Configuration
+# ================================
+
+# Local KiCad settings (machine-specific)
+*.kicad_prl
+fp-info-cache
+
+# KiCad lock files
+*.lck
+
+# KiCad autosave and backup files
+*-autosave*
+*-backup*
+*-backups/
+*.bak
+*.tmp
+*.bck
+
+# KiCad internal file history
+.history/
+
+# Legacy KiCad files (safe to ignore if present)
+*.net
+*.xml
+
+
+# ================================
+# Generated Fabrication Outputs
+# ================================
+
+# Gerber and drill files
+*.gbr
+*.gtl
+*.gbl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.gm1
+*.gko
+*.gm2
+*.gp*
+*.pho
+*.drl
+*.drd
+*.map
+*.rpt
+*.ps
+# *.pdf
+*.svg
+*.dxf
+*.gerber
+
+# IPC-2581 and ODB++ exports
+*.ipc
+*.ipc2581
+*.tgz
+
+# Pick-and-place and position files
+*.pos
+*.csv
+
+# Fabrication packages
+*.zip
+
+
+# ================================
+# Exported Documentation
+# ================================
+
+# Generated outputs
+exports/
+releases/
+
+# Keep fabrication configuration files
+!fab/*.gbrjob
+
+
+# ================================
+# Operating System Files
+# ================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ================================
+# Editor and IDE Files
+# ================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+
+# ================================
+# Optional: Ignore downloaded 3D models
+# (Uncomment if you do NOT want to track them)
+# ================================
+
+# *.step
+# *.stp
+# *.wrl
+# *.igs
+# *.iges
