@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "Node.IO_1N5819HW-7-F") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/1N5819HW-7-F.kicad_sym") (options "") (descr ""))
 	(lib (name "Node.IO_LDL1117S33R") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/LDL1117S33R.kicad_sym") (options "") (descr ""))
+	(lib (name "Node.IO_1571563-2") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/1571563-2.kicad_sym") (options "") (descr ""))
 )
