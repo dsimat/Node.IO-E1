@@ -1790,14 +1790,53 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Input Voltage from 5V to 18V"
+	(text "Power Section"
 		(exclude_from_sim no)
-		(at 81.28 19.558 0)
+		(at 89.916 18.796 0)
 		(effects
 			(font
 				(size 2.54 2.54)
 				(thickness 0.508)
 				(bold yes)
+			)
+		)
+		(uuid "33246822-cc6c-4ad4-b166-816c1d5b3dd8")
+	)
+	(text "Power Connector"
+		(exclude_from_sim no)
+		(at 144.526 70.612 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "4f24f275-5602-4cbf-bdd3-7afad300d63f")
+	)
+	(text "USB Port"
+		(exclude_from_sim no)
+		(at 38.862 27.432 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "d3ab2f5f-0cec-488b-9bf3-b67539c308a8")
+	)
+	(text "Input Voltage from 5V to 18V"
+		(exclude_from_sim no)
+		(at 102.108 88.646 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 0 0 0 1)
 			)
 		)
 		(uuid "de1dfb0a-ebf2-4d3d-9a80-c5687f9308d8")
@@ -1982,7 +2021,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 26.67) (xy 177.8 29.21)
+			(xy 148.59 88.9) (xy 148.59 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2022,7 +2061,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 24.13) (xy 171.45 24.13)
+			(xy 148.59 86.36) (xy 142.24 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2032,7 +2071,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 19.05) (xy 177.8 24.13)
+			(xy 148.59 81.28) (xy 148.59 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2092,7 +2131,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 26.67) (xy 177.8 26.67)
+			(xy 142.24 88.9) (xy 148.59 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2568,7 +2607,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 166.37 24.13 0)
+		(at 137.16 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2579,7 +2618,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a8caf53-0783-48f4-aa8f-57c64c09bf6a")
 		(property "Reference" "J2"
-			(at 167.005 19.05 0)
+			(at 137.795 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2589,7 +2628,7 @@
 			)
 		)
 		(property "Value" "Input Power"
-			(at 167.005 21.59 0)
+			(at 137.795 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2599,7 +2638,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 24.13 0)
+			(at 137.16 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2610,7 +2649,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 24.13 0)
+			(at 137.16 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2660,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 166.37 24.13 0)
+			(at 137.16 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,7 +2884,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 29.21 0)
+		(at 148.59 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2856,7 +2895,7 @@
 		(fields_autoplaced yes)
 		(uuid "73d02a1b-d0a2-4b1d-a82c-18b88e07fd54")
 		(property "Reference" "#PWR08"
-			(at 177.8 35.56 0)
+			(at 148.59 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2906,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 34.29 0)
+			(at 148.59 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2877,7 +2916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 29.21 0)
+			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2888,7 +2927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 29.21 0)
+			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2899,7 +2938,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 29.21 0)
+			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,7 +3208,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 177.8 19.05 0)
+		(at 148.59 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3180,7 +3219,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8851be2-1363-4b29-8e07-af68432509f8")
 		(property "Reference" "#PWR07"
-			(at 177.8 22.86 0)
+			(at 148.59 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3191,7 +3230,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 177.8 13.97 0)
+			(at 148.59 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3201,7 +3240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 19.05 0)
+			(at 148.59 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3212,7 +3251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 19.05 0)
+			(at 148.59 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3223,7 +3262,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 177.8 19.05 0)
+			(at 148.59 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
