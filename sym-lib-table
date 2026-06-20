@@ -6,4 +6,5 @@
 	(lib (name "Node.IO_ESP32-C3-MINI-1-N4") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/ESP32-C3-MINI-1-N4.kicad_sym") (options "") (descr ""))
 	(lib (name "Node.IO_BMI323") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/BMI323.kicad_sym") (options "") (descr ""))
 	(lib (name "Node.IO_BME688") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/BME688.kicad_sym") (options "") (descr ""))
+	(lib (name "Node.IO_UJ20-C-H-G-SMT-1A-P16-TR") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/UJ20-C-H-G-SMT-1A-P16-TR.kicad_sym") (options "") (descr ""))
 )
