@@ -468,6 +468,48 @@
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "EU_RoHS_Compliance",
+          "name": "EU_RoHS_Compliance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Comment",
+          "name": "Comment",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -518,7 +560,7 @@
         "uuid": "15212694-3171-44c1-a20a-8c911f30d7cb"
       }
     ],
-    "used_designators": "U2-3,#PWR14-41,S1-2,C3-12,IC1,R1-11,Q1-2,SW1-2,H1-4",
+    "used_designators": "U2-4,#PWR14-48,S1-2,C3-14,IC1,R1-11,Q1-2,SW1-2,H1-4",
     "variants": []
   },
   "sheets": [
