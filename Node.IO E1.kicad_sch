@@ -7095,6 +7095,12 @@
 		(uuid "4fee305e-2b72-4fb5-8d59-8e42d6bdfc19")
 	)
 	(junction
+		(at 218.44 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a25b12c-7ef0-45e4-9679-cd487594a7d0")
+	)
+	(junction
 		(at 116.84 220.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7143,16 +7149,16 @@
 		(uuid "9b1396a7-7674-4d37-a68d-0fb99a401bca")
 	)
 	(junction
-		(at 218.44 189.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4eb3f0d-45b0-4c36-b6e8-b752213635bf")
-	)
-	(junction
 		(at 246.38 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aad5a3e7-b6dc-49ce-b642-297076ab41fb")
+	)
+	(junction
+		(at 218.44 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af0899e0-425a-4b10-9bfd-8a7335a064d5")
 	)
 	(junction
 		(at 139.7 31.75)
@@ -7189,12 +7195,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f502f23f-79e0-499e-b6c5-82876f15efc7")
-	)
-	(junction
-		(at 218.44 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd92750f-643b-4432-ab97-fe151d32dfe6")
 	)
 	(no_connect
 		(at 83.82 182.88)
@@ -7299,16 +7299,6 @@
 	(no_connect
 		(at 204.47 85.09)
 		(uuid "f55d2956-5e7c-4240-ad81-ee88c3355554")
-	)
-	(wire
-		(pts
-			(xy 205.74 189.23) (xy 218.44 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02a8aea6-bb78-4519-bcb1-b9bcf8612b07")
 	)
 	(wire
 		(pts
@@ -7442,7 +7432,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 189.23) (xy 232.41 186.69)
+			(xy 199.39 189.23) (xy 199.39 186.69)
 		)
 		(stroke
 			(width 0)
@@ -7652,7 +7642,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 181.61) (xy 205.74 179.07)
+			(xy 218.44 181.61) (xy 218.44 179.07)
 		)
 		(stroke
 			(width 0)
@@ -7759,16 +7749,6 @@
 			(type default)
 		)
 		(uuid "4611272e-10db-4de6-989b-c19d9f4cc3cc")
-	)
-	(wire
-		(pts
-			(xy 218.44 179.07) (xy 232.41 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46a20849-7ae3-47ca-b8bc-bda4ee478fe1")
 	)
 	(wire
 		(pts
@@ -8009,6 +7989,16 @@
 			(type default)
 		)
 		(uuid "623a3c84-6f74-4a1f-b622-7967b3b8490d")
+	)
+	(wire
+		(pts
+			(xy 218.44 179.07) (xy 199.39 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62d5db77-609a-4c0d-926e-36a6e24450cc")
 	)
 	(wire
 		(pts
@@ -8742,6 +8732,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 189.23) (xy 199.39 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3b36e18-c477-4e11-9d9e-91da76e639b0")
+	)
+	(wire
+		(pts
 			(xy 181.61 214.63) (xy 215.9 214.63)
 		)
 		(stroke
@@ -9092,16 +9092,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 189.23) (xy 232.41 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f054cb22-a9cf-47ed-8271-49ad8a480f97")
-	)
-	(wire
-		(pts
 			(xy 124.46 220.98) (xy 142.24 220.98)
 		)
 		(stroke
@@ -9142,7 +9132,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 186.69) (xy 205.74 189.23)
+			(xy 218.44 186.69) (xy 218.44 189.23)
 		)
 		(stroke
 			(width 0)
@@ -9232,16 +9222,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 179.07) (xy 218.44 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc3a1316-e888-4ec5-a050-ca170be3559f")
-	)
-	(wire
-		(pts
 			(xy 246.38 87.63) (xy 246.38 85.09)
 		)
 		(stroke
@@ -9272,7 +9252,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 179.07) (xy 232.41 181.61)
+			(xy 199.39 179.07) (xy 199.39 181.61)
 		)
 		(stroke
 			(width 0)
@@ -9722,7 +9702,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 232.41 184.15 0)
+		(at 199.39 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9733,7 +9713,7 @@
 		(fields_autoplaced yes)
 		(uuid "069ad51b-a960-48dc-9bb1-6ed6d30ecb45")
 		(property "Reference" "C9"
-			(at 234.95 182.8862 0)
+			(at 201.93 182.8862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9744,7 +9724,7 @@
 			)
 		)
 		(property "Value" "10uF/25V(20%)"
-			(at 234.95 185.4262 0)
+			(at 201.93 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9755,7 +9735,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 232.41 184.15 0)
+			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9766,7 +9746,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 184.15 0)
+			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9777,7 +9757,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 232.41 184.15 0)
+			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14881,7 +14861,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 327.66 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -15167,7 +15147,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 205.74 184.15 0)
+		(at 218.44 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15178,7 +15158,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f6a6a44-daf4-43a0-87cf-b79f13bb27b3")
 		(property "Reference" "C8"
-			(at 208.28 182.8862 0)
+			(at 220.98 182.8862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15189,7 +15169,7 @@
 			)
 		)
 		(property "Value" "0.1uF/50V(10%)"
-			(at 208.28 185.4262 0)
+			(at 220.98 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15200,7 +15180,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 205.74 184.15 0)
+			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15211,7 +15191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 184.15 0)
+			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15222,7 +15202,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 205.74 184.15 0)
+			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15442,7 +15422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 353.06 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -15917,7 +15897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 378.46 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -18884,7 +18864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
 			(at 303.53 236.22 0)
 			(hide yes)
 			(show_name no)
