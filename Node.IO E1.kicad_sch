@@ -10554,7 +10554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 76.2 156.2162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10598,7 +10598,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 73.66 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10609,7 +10609,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 73.66 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11826,7 +11848,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 384.81 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11870,7 +11892,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 382.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11881,7 +11903,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 382.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 382.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 382.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12031,7 +12075,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 383.54 153.6762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12075,7 +12119,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 381 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12086,7 +12130,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 381 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 381 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 381 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12135,7 +12201,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 199.39 114.3062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12179,7 +12245,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 196.85 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12190,7 +12256,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 196.85 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13771,7 +13859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/50V(10%)"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 50.8 270.5162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13815,7 +13903,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 48.26 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -13826,7 +13914,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 48.26 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 48.26 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 48.26 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -14987,7 +15097,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 368.3 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15031,7 +15141,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 365.76 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -15042,7 +15152,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 365.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 365.76 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 365.76 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -15687,7 +15819,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/50V(10%)"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 220.98 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15731,7 +15863,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -15742,7 +15874,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -17426,7 +17580,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 248.92 95.2562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17470,7 +17624,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 246.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -17481,7 +17635,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 246.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -19638,7 +19814,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/50V(10%)"
+		(property "Value" "0.1uF/25V(10%)"
 			(at 100.33 269.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19682,7 +19858,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 97.79 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -19693,7 +19869,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
+			(at 97.79 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 97.79 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
 			(at 97.79 267.97 0)
 			(hide yes)
 			(show_name no)
