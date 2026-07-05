@@ -12283,7 +12283,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 71.12 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12294,7 +12294,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "634-CP2102NA02QFN28R"
+			(at 71.12 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Silicon Labs"
+			(at 71.12 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CP2102N-A02-GQFN28R"
 			(at 71.12 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12780,7 +12802,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "BOSCH"
+		(property "Manufacturer" "Bosch Sensortec"
 			(at 339.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12791,7 +12813,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 339.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12802,7 +12824,18 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "828-BME688CT-ND"
+			(at 339.09 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "BME688"
 			(at 339.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14354,7 +14387,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 181.61 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -14365,7 +14398,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-CC603KRX5R8BB105"
+			(at 181.61 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 181.61 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
 			(at 181.61 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -17519,7 +17574,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17530,7 +17585,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-CC603KRX5R8BB105"
+			(at 38.1 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 38.1 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -18667,7 +18744,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF/16V(10%)"
 			(at 96.52 41.9162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18711,7 +18788,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 93.98 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -18722,7 +18799,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-CC603KRX5R8BB105"
+			(at 93.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 93.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
 			(at 93.98 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -18826,7 +18925,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 233.68 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -18837,7 +18936,18 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "356-ESP32C3MINI1N4X"
+			(at 233.68 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "ESP32-C3-MINI-1-N4X"
 			(at 233.68 227.33 0)
 			(hide yes)
 			(show_name no)
