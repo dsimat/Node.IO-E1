@@ -14343,7 +14343,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/16V(10%)"
+		(property "Value" "1uF/25V(10%)"
 			(at 184.15 219.7162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17530,7 +17530,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/16V(10%)"
+		(property "Value" "1uF/25V(10%)"
 			(at 40.64 194.3162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18744,7 +18744,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/16V(10%)"
+		(property "Value" "1uF/25V(10%)"
 			(at 96.52 41.9162 0)
 			(show_name no)
 			(do_not_autoplace no)
