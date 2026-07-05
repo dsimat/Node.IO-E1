@@ -11053,8 +11053,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "262-BMI323"
-			(at 231.14 567.31 0)
+		(property "Manufacturer" "BOSCH"
+			(at 204.47 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11062,11 +11062,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMI323?qs=By6Nw2ByBD3%2FE1v0UqNQPQ%3D%3D"
-			(at 231.14 667.31 0)
+		(property "Manufacturer Part Number" "BMI323"
+			(at 204.47 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,31 +11073,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "BOSCH"
-			(at 231.14 767.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BMI323"
-			(at 231.14 867.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
 			)
 		)
 		(pin "2"
@@ -11363,7 +11337,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "TE"
+		(property "Manufacturer" "TE"
 			(at 86.36 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -11372,7 +11346,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -12852,7 +12825,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "BOSCH"
+		(property "Manufacturer" "BOSCH"
 			(at 339.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12861,7 +12834,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "5"
@@ -13228,7 +13200,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Diodes Inc."
+		(property "Manufacturer" "Diodes Inc."
 			(at 132.08 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -13237,7 +13209,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "A"
@@ -14144,18 +14115,6 @@
 				(justify bottom)
 			)
 		)
-		(property "SNAPEDA_PN" "LDL1117S33R"
-			(at 115.57 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Availability" "In Stock"
 			(at 115.57 38.1 0)
 			(hide yes)
@@ -14168,7 +14127,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "STMicroelectronics"
+		(property "Manufacturer" "STMicroelectronics"
 			(at 115.57 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14177,7 +14136,17 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+			)
+		)
+		(property "Manufacturer Part Number" "LDL1117S33R"
+			(at 115.57 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "3"
@@ -16823,7 +16792,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
+		(property "Manufacturer" "Same Sky"
 			(at 34.29 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16832,7 +16801,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "A8"
@@ -17710,18 +17678,6 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Global Connector Technology"
-			(at 342.9 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Availability" "In Stock"
 			(at 342.9 163.83 0)
 			(hide yes)
@@ -17734,7 +17690,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SNAPEDA_PN" "MEM2085-00-115-00-A"
+		(property "Manufacturer" "Global Connector Technology"
 			(at 342.9 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -17743,7 +17699,17 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
+			)
+		)
+		(property "Manufacturer Part Number" "MEM2085-00-115-00-A"
+			(at 342.9 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "G8"
@@ -18870,7 +18836,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Espressif Systems"
+		(property "Manufacturer" "Espressif Systems"
 			(at 233.68 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -18879,7 +18845,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "22"
@@ -20158,7 +20123,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "TE"
+		(property "Manufacturer" "TE"
 			(at 35.56 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -20167,7 +20132,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
