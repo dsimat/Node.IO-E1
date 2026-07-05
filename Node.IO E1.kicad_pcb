@@ -403,9 +403,7 @@
 		(path "/ad5a9aec-5c62-4f33-b52a-4c70d8640ad9")
 		(sheetname "/")
 		(sheetfile "Node.IO E1.kicad_sch")
-		(solder_mask_margin 0)
 		(solder_paste_margin 0)
-		(clearance 0)
 		(attr smd allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
