@@ -527,7 +527,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "exports/",
+      "plot": "exports/gerbers/",
       "specctra_dsn": "",
       "vrml": ""
     },
