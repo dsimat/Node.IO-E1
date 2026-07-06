@@ -17055,7 +17055,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 34.29 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -17066,7 +17066,18 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "179-CHGSMT1AP16TR"
+			(at 34.29 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "UJ20-C-H-G-SMT-1A-P16-TR"
 			(at 34.29 95.25 0)
 			(hide yes)
 			(show_name no)
