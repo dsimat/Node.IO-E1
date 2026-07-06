@@ -193,7 +193,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x04_Pin"
+		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -213,8 +213,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04_Pin"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x03_Pin"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -245,7 +245,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated"
+			(property "Description" "Generic connector, single row, 01x03, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -288,7 +288,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_Pin_1_1"
+			(symbol "Conn_01x03_Pin_1_1"
 				(rectangle
 					(start 0.8636 2.667)
 					(end 0 2.413)
@@ -314,17 +314,6 @@
 				(rectangle
 					(start 0.8636 -2.413)
 					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -360,18 +349,6 @@
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -428,24 +405,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7126,7 +7085,7 @@
 		)
 		(uuid "52945c8d-8dc2-47e7-8200-148a5e583131")
 	)
-	(text "Microcontroller Section"
+	(text "Microcontroller"
 		(exclude_from_sim no)
 		(at 221.234 159.512 0)
 		(effects
@@ -9563,16 +9522,6 @@
 		)
 		(uuid "1c55d509-b9dd-413a-b1a5-9f622b1cc433")
 	)
-	(label "IO0"
-		(at 193.04 247.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c82254c-d0eb-4e9a-88f0-b6ae98b07728")
-	)
 	(label "GPIO8"
 		(at 181.61 281.94 0)
 		(effects
@@ -9582,6 +9531,16 @@
 			(justify left bottom)
 		)
 		(uuid "1d355e3e-7c35-4af9-88be-bd42a35c9be9")
+	)
+	(label "Enable"
+		(at 208.28 214.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24296cda-7837-41b9-8943-d9298d18df80")
 	)
 	(label "IO0"
 		(at 215.9 219.71 180)
@@ -9623,6 +9582,16 @@
 		)
 		(uuid "33f1e081-331f-42f2-99cc-07eb55064555")
 	)
+	(label "IO1"
+		(at 198.12 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35900c03-e84a-4a3c-84e9-3e68c6ba0ea5")
+	)
 	(label "SPI_CS"
 		(at 322.58 168.91 180)
 		(effects
@@ -9653,16 +9622,6 @@
 		)
 		(uuid "3efec08d-b906-41b3-a4f0-a4f95b0b822c")
 	)
-	(label "IO3"
-		(at 193.04 240.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "49d29145-4ff3-4e2b-a4f5-dcf3e244ce9c")
-	)
 	(label "Boot"
 		(at 154.94 231.14 0)
 		(effects
@@ -9683,15 +9642,15 @@
 		)
 		(uuid "4ed4f474-ef1a-4694-bd48-783708492f10")
 	)
-	(label "IO3"
-		(at 215.9 227.33 180)
+	(label "IO2"
+		(at 198.12 246.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "52a25503-0572-49d4-9365-3490edf70c3e")
+		(uuid "58a1e0c9-ec5e-47f5-bc90-1142f241b4d9")
 	)
 	(label "MOSI"
 		(at 251.46 229.87 0)
@@ -9713,15 +9672,15 @@
 		)
 		(uuid "5babba25-4bd3-4ce5-9e7e-1e70e0b4758e")
 	)
-	(label "IO2"
-		(at 193.04 242.57 0)
+	(label "IO0"
+		(at 198.12 251.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5e7db492-fab7-43de-ae45-bacd49961f0a")
+		(uuid "658ddc2b-f16d-40f4-8d55-5a42423717f8")
 	)
 	(label "BMI_INT1"
 		(at 215.9 234.95 180)
@@ -9783,6 +9742,16 @@
 		)
 		(uuid "8a1ad906-3aa9-4169-acec-599acf6b1c06")
 	)
+	(label "SPI_CS"
+		(at 215.9 227.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "900fd543-e8f2-4191-b462-9c18dc8b51fe")
+	)
 	(label "IO1"
 		(at 215.9 222.25 180)
 		(effects
@@ -9822,16 +9791,6 @@
 			(justify right bottom)
 		)
 		(uuid "a8212c83-7670-4471-81f4-0ab7a4d3fb3f")
-	)
-	(label "IO1"
-		(at 193.04 245.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1b05d2c-aef9-42b1-b812-4042ebafafad")
 	)
 	(label "U0TXD"
 		(at 215.9 242.57 180)
@@ -9873,6 +9832,16 @@
 		)
 		(uuid "c4584992-9f8c-452e-98e3-4fb5d3c8ed4f")
 	)
+	(label "Boot"
+		(at 251.46 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca0751c7-93c4-40ff-8110-d7c257563d6a")
+	)
 	(label "Enable"
 		(at 153.67 191.77 0)
 		(effects
@@ -9902,16 +9871,6 @@
 			(justify right bottom)
 		)
 		(uuid "e917fcc8-6611-4001-9d14-07267ea15027")
-	)
-	(label "SPI_CS"
-		(at 251.46 224.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ecf56261-76ca-40f6-b783-939f48b7b62d")
 	)
 	(label "USB_D-"
 		(at 58.42 190.5 180)
@@ -16792,114 +16751,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 187.96 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3ee9738-5b4b-4915-a331-f66010c1828e")
-		(property "Reference" "J4"
-			(at 188.595 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 188.595 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 187.96 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 187.96 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor" ""
-			(at 187.96 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor Part Number" ""
-			(at 187.96 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e90421f5-0f77-4bc8-855c-d9d6846177cb")
-		)
-		(pin "4"
-			(uuid "af40f91d-264f-43da-9594-ca47d67de3d1")
-		)
-		(pin "3"
-			(uuid "1cd1eaf0-9c20-4d21-9423-350cf8529aa6")
-		)
-		(pin "1"
-			(uuid "b49c7bd6-0c92-4a4a-a4c7-dbf920d0f143")
-		)
-		(instances
-			(project "Node.IO E1"
-				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 97.79 274.32 0)
 		(unit 1)
@@ -16989,7 +16840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad5a9aec-5c62-4f33-b52a-4c70d8640ad9")
-		(property "Reference" "J6"
+		(property "Reference" "J1"
 			(at 34.29 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17139,7 +16990,7 @@
 		(instances
 			(project "Node.IO E1"
 				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
-					(reference "J6")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -18787,6 +18638,89 @@
 			(project "Node.IO E1"
 				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 193.04 248.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d50c1701-b544-43d7-a3b9-6b37a647169e")
+		(property "Reference" "J4"
+			(at 193.675 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 193.675 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3ab37058-418c-44e9-8a5d-f3a725c244f1")
+		)
+		(pin "1"
+			(uuid "2ab92b24-f1cd-41f8-b957-9a770de1d37c")
+		)
+		(pin "2"
+			(uuid "f7ebff22-bd9e-441d-9755-ce8f1d688fa5")
+		)
+		(instances
+			(project "Node.IO E1"
+				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
+					(reference "J4")
 					(unit 1)
 				)
 			)
