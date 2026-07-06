@@ -3,7 +3,7 @@
 ## Description
 A KiCad example project, based on the PCB Mentor Workshop. The board is a complete IOT board with two sensors: a VOC sensor and an IMU.
 
-## Schematics
+## Schematic
 <img src="./img/Schematic.png" alt="Schematic" height="800">
 
 ## PCB
