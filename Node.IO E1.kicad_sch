@@ -14682,7 +14682,7 @@
 				)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K/25V(1%)"
 			(at 121.92 218.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14725,7 +14725,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 121.92 220.98 90)
 			(hide yes)
 			(show_name no)
@@ -14736,7 +14736,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "652-CRT0603ADY-1002E"
+			(at 121.92 220.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 121.92 220.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
 			(at 121.92 220.98 90)
 			(hide yes)
 			(show_name no)
@@ -16566,7 +16588,7 @@
 				)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K/25V(1%)"
 			(at 121.92 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16609,7 +16631,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 121.92 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -16620,7 +16642,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "652-CRT0603ADY-1002E"
+			(at 121.92 203.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 121.92 203.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
 			(at 121.92 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -17113,7 +17157,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K/25V(1%)"
 			(at 184.15 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17157,7 +17201,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 181.61 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17168,7 +17212,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "652-CRT0603ADY-1002E"
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
 			(at 181.61 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -19609,7 +19675,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K/25V(1%)"
 			(at 182.88 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19653,7 +19719,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 180.34 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -19664,7 +19730,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "652-CRT0603ADY-1002E"
+			(at 180.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 180.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
 			(at 180.34 273.05 0)
 			(hide yes)
 			(show_name no)
