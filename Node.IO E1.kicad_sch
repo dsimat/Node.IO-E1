@@ -7179,10 +7179,10 @@
 		(uuid "035666d5-1751-4c27-930a-c68aa01932e8")
 	)
 	(junction
-		(at 88.9 36.83)
+		(at 80.01 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "042b5a03-611e-4cd0-854e-46f26da40ccd")
+		(uuid "0d385bbb-8813-4320-8164-d8ac7d09b248")
 	)
 	(junction
 		(at 114.3 203.2)
@@ -7191,7 +7191,7 @@
 		(uuid "0f0fec32-f60a-4e44-a32a-80006a20f0cc")
 	)
 	(junction
-		(at 365.76 40.64)
+		(at 363.22 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1306d4aa-ba90-40f0-b658-f76c3fcc70ca")
@@ -7221,7 +7221,13 @@
 		(uuid "21998240-70ce-4c79-94fb-f70a40bd27c1")
 	)
 	(junction
-		(at 382.27 40.64)
+		(at 80.01 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d3cb522-fa8a-4a5c-b08a-d5172eae6fb8")
+	)
+	(junction
+		(at 387.35 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "303bfb46-5326-45b9-a39c-f51ef5756485")
@@ -7233,19 +7239,13 @@
 		(uuid "327dcb37-e55a-4b1d-b7f4-385eb517bacd")
 	)
 	(junction
-		(at 88.9 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40ab2b2d-6365-4ac0-820f-9ab7ad3fa854")
-	)
-	(junction
 		(at 181.61 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44ceb7ed-c786-48c6-8b3f-389221e16ed8")
 	)
 	(junction
-		(at 88.9 39.37)
+		(at 80.01 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d1e8d81-8904-4320-83bf-0241b7136755")
@@ -7293,12 +7293,6 @@
 		(uuid "9474b0b0-6d1e-4b51-9c60-8030063001c3")
 	)
 	(junction
-		(at 86.36 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9755f71b-45b0-415e-8550-bf7fbb65127c")
-	)
-	(junction
 		(at 38.1 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7333,6 +7327,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf55edf7-eb2b-4f6d-953b-b94b99142451")
+	)
+	(junction
+		(at 86.36 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5a3785b-e1b6-499f-a4f1-c706608ead99")
 	)
 	(junction
 		(at 90.17 71.12)
@@ -7604,7 +7604,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 149.86) (xy 73.66 149.86)
+			(xy 96.52 149.86) (xy 73.66 149.86)
 		)
 		(stroke
 			(width 0)
@@ -7654,7 +7654,7 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 48.26) (xy 382.27 53.34)
+			(xy 387.35 48.26) (xy 387.35 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7814,7 +7814,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 36.83) (xy 365.76 40.64)
+			(xy 363.22 36.83) (xy 363.22 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7914,7 +7914,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 157.48) (xy 86.36 160.02)
+			(xy 96.52 157.48) (xy 96.52 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7931,6 +7931,16 @@
 			(type default)
 		)
 		(uuid "46f51cef-b8df-481a-ab98-c2edb0c55270")
+	)
+	(wire
+		(pts
+			(xy 80.01 49.53) (xy 80.01 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4813e506-09c6-4dde-a617-611de2efa0aa")
 	)
 	(wire
 		(pts
@@ -8034,7 +8044,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 67.31) (xy 377.19 40.64)
+			(xy 382.27 67.31) (xy 382.27 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8144,7 +8154,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 149.86) (xy 86.36 152.4)
+			(xy 96.52 149.86) (xy 96.52 152.4)
 		)
 		(stroke
 			(width 0)
@@ -8284,7 +8294,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 40.64) (xy 365.76 40.64)
+			(xy 359.41 40.64) (xy 363.22 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8474,7 +8484,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 39.37) (xy 88.9 41.91)
+			(xy 80.01 39.37) (xy 80.01 41.91)
 		)
 		(stroke
 			(width 0)
@@ -8524,7 +8534,7 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 36.83) (xy 382.27 40.64)
+			(xy 387.35 36.83) (xy 387.35 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8544,7 +8554,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 39.37) (xy 88.9 39.37)
+			(xy 95.25 39.37) (xy 80.01 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8614,7 +8624,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 36.83) (xy 88.9 39.37)
+			(xy 80.01 35.56) (xy 80.01 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8634,17 +8644,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 46.99) (xy 88.9 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0738e2b-a09e-457e-b987-8182a250394c")
-	)
-	(wire
-		(pts
-			(xy 88.9 49.53) (xy 88.9 50.8)
+			(xy 80.01 46.99) (xy 80.01 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8754,7 +8754,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 34.29) (xy 88.9 36.83)
+			(xy 80.01 34.29) (xy 80.01 35.56)
 		)
 		(stroke
 			(width 0)
@@ -8774,7 +8774,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 48.26) (xy 365.76 53.34)
+			(xy 363.22 48.26) (xy 363.22 53.34)
 		)
 		(stroke
 			(width 0)
@@ -8804,7 +8804,7 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 67.31) (xy 377.19 67.31)
+			(xy 354.33 67.31) (xy 382.27 67.31)
 		)
 		(stroke
 			(width 0)
@@ -8834,7 +8834,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 40.64) (xy 382.27 40.64)
+			(xy 382.27 40.64) (xy 387.35 40.64)
 		)
 		(stroke
 			(width 0)
@@ -9154,7 +9154,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 40.64) (xy 365.76 43.18)
+			(xy 363.22 40.64) (xy 363.22 43.18)
 		)
 		(stroke
 			(width 0)
@@ -9314,7 +9314,17 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 40.64) (xy 382.27 43.18)
+			(xy 96.52 160.02) (xy 86.36 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b3d9c7-073d-4dc2-88ba-2edefac4d322")
+	)
+	(wire
+		(pts
+			(xy 387.35 40.64) (xy 387.35 43.18)
 		)
 		(stroke
 			(width 0)
@@ -9959,7 +9969,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9970,7 +9980,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "490-10748-1-ND"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRM21BR61E106MA73L"
 			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10414,7 +10446,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 382.27 36.83 0)
+		(at 387.35 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10425,7 +10457,7 @@
 		(fields_autoplaced yes)
 		(uuid "15c336fd-0c8a-409e-a9f8-87c09cda6aee")
 		(property "Reference" "#PWR044"
-			(at 382.27 40.64 0)
+			(at 387.35 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,7 +10468,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 382.27 31.75 0)
+			(at 387.35 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10446,7 +10478,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 36.83 0)
+			(at 387.35 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10457,7 +10489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 36.83 0)
+			(at 387.35 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10468,7 +10500,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 382.27 36.83 0)
+			(at 387.35 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11797,7 +11829,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 382.27 45.72 0)
+		(at 387.35 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11808,7 +11840,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b8bb7e4-b44f-4ab0-a34f-66f5dd1ff306")
 		(property "Reference" "C14"
-			(at 384.81 44.4562 0)
+			(at 389.89 44.4562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11819,7 +11851,7 @@
 			)
 		)
 		(property "Value" "0.1uF/25V(10%)"
-			(at 384.81 46.9962 0)
+			(at 389.89 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11830,7 +11862,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11841,7 +11873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11852,7 +11884,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11863,7 +11895,7 @@
 			)
 		)
 		(property "Vendor" "Mouser Electronics"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11874,7 +11906,7 @@
 			)
 		)
 		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11885,7 +11917,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11896,7 +11928,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
-			(at 382.27 45.72 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12561,7 +12593,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 365.76 36.83 0)
+		(at 363.22 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12572,7 +12604,7 @@
 		(fields_autoplaced yes)
 		(uuid "425c575c-556a-48a9-891b-087bd47f7162")
 		(property "Reference" "#PWR042"
-			(at 365.76 40.64 0)
+			(at 363.22 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12583,7 +12615,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 365.76 31.75 0)
+			(at 363.22 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12593,7 +12625,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 365.76 36.83 0)
+			(at 363.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12604,7 +12636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 36.83 0)
+			(at 363.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12615,7 +12647,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 365.76 36.83 0)
+			(at 363.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13160,7 +13192,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 132.08 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -13171,7 +13203,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 132.08 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -13182,7 +13214,18 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "1N5819HW-FDICT-ND"
+			(at 132.08 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "1N5819HW-7-F"
 			(at 132.08 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -14549,7 +14592,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "4.7uF/25V(10%)"
 			(at 137.16 44.4562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14593,7 +14636,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 134.62 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -14604,7 +14647,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "490-12295-1-ND"
+			(at 134.62 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 134.62 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRT188C81E475KE13D"
 			(at 134.62 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15068,7 +15133,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 365.76 45.72 0)
+		(at 363.22 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15079,7 +15144,7 @@
 		(fields_autoplaced yes)
 		(uuid "73ce1eb5-2185-4516-8ee1-289623a0319a")
 		(property "Reference" "C13"
-			(at 368.3 44.4562 0)
+			(at 365.76 44.4562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15090,7 +15155,7 @@
 			)
 		)
 		(property "Value" "0.1uF/25V(10%)"
-			(at 368.3 46.9962 0)
+			(at 365.76 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15101,7 +15166,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15112,7 +15177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15123,7 +15188,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15134,7 +15199,7 @@
 			)
 		)
 		(property "Vendor" "Mouser Electronics"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15145,7 +15210,7 @@
 			)
 		)
 		(property "Vendor Part Number" "603-C0603ZRY5V8BB104"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15156,7 +15221,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15167,7 +15232,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
-			(at 365.76 45.72 0)
+			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15350,7 +15415,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 50.8 0)
+		(at 80.01 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15361,7 +15426,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d03154b-749f-4bca-8c78-97c0934398c2")
 		(property "Reference" "#PWR010"
-			(at 88.9 57.15 0)
+			(at 80.01 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15372,7 +15437,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 55.88 0)
+			(at 80.01 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15382,7 +15447,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 50.8 0)
+			(at 80.01 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15393,7 +15458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 50.8 0)
+			(at 80.01 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15404,7 +15469,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 50.8 0)
+			(at 80.01 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15529,7 +15594,8 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 88.9 36.83 90)
+		(at 80.01 35.56 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15537,10 +15603,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8914fd1a-300b-42ad-966d-2f1483644b86")
 		(property "Reference" "#FLG02"
-			(at 86.995 36.83 0)
+			(at 81.915 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15551,7 +15616,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 85.09 36.8299 90)
+			(at 83.82 35.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15562,7 +15627,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 36.83 0)
+			(at 80.01 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15573,7 +15638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 36.83 0)
+			(at 80.01 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15584,7 +15649,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 88.9 36.83 0)
+			(at 80.01 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16370,7 +16435,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 382.27 53.34 0)
+		(at 387.35 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16381,7 +16446,7 @@
 		(fields_autoplaced yes)
 		(uuid "9665339f-2452-4af4-869f-56aa259f1213")
 		(property "Reference" "#PWR045"
-			(at 382.27 59.69 0)
+			(at 387.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16392,7 +16457,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 382.27 58.42 0)
+			(at 387.35 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16402,7 +16467,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 53.34 0)
+			(at 387.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16413,7 +16478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 53.34 0)
+			(at 387.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16424,7 +16489,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 382.27 53.34 0)
+			(at 387.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16526,7 +16591,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 365.76 53.34 0)
+		(at 363.22 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16537,7 +16602,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d258689-c9c7-42a8-90aa-e1ad3cc70cce")
 		(property "Reference" "#PWR043"
-			(at 365.76 59.69 0)
+			(at 363.22 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16548,7 +16613,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 365.76 58.42 0)
+			(at 363.22 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16558,7 +16623,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 365.76 53.34 0)
+			(at 363.22 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16569,7 +16634,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 53.34 0)
+			(at 363.22 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16580,7 +16645,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 365.76 53.34 0)
+			(at 363.22 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17815,6 +17880,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 80.01 49.53 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c235788b-233f-4a9c-a02b-30ccb13e4c53")
+		(property "Reference" "#FLG05"
+			(at 81.915 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 83.82 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 80.01 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8d6a44d-2656-44fe-82fc-715e79e0b80d")
+		)
+		(instances
+			(project "Node.IO E1"
+				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 196.85 104.14 0)
 		(unit 1)
@@ -18071,7 +18215,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 86.36 154.94 0)
+		(at 96.52 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18082,7 +18226,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5a3f2aa-1f76-41a3-9abe-801abe69a536")
 		(property "Reference" "C3"
-			(at 88.9 153.6762 0)
+			(at 99.06 153.6762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18092,8 +18236,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 88.9 156.2162 0)
+		(property "Value" "4.7uF/25V(10%)"
+			(at 99.06 156.2162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18104,7 +18248,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 86.36 154.94 0)
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18115,7 +18259,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 154.94 0)
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18126,7 +18270,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 86.36 154.94 0)
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18136,8 +18280,8 @@
 				)
 			)
 		)
-		(property "Vendor" ""
-			(at 86.36 154.94 0)
+		(property "Vendor" "DigiKey"
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18147,8 +18291,30 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
-			(at 86.36 154.94 0)
+		(property "Vendor Part Number" "490-12295-1-ND"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRT188C81E475KE13D"
+			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18486,85 +18652,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 88.9 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d2bdb5ae-595a-432a-80fb-ddddcb481ee0")
-		(property "Reference" "#FLG01"
-			(at 86.995 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 85.09 49.5299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 88.9 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06a1230e-b168-4e3e-9979-b1f3020cf54c")
-		)
-		(instances
-			(project "Node.IO E1"
-				(path "/15212694-3171-44c1-a20a-8c911f30d7cb"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 149.86 67.31 0)
 		(unit 1)
@@ -18785,6 +18872,50 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samtec Inc."
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-103-T-A"
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" "DigiKey"
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor Part Number" "612-TS-103-T-A-ND"
+			(at 193.04 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "3ab37058-418c-44e9-8a5d-f3a725c244f1")
 		)
@@ -18987,7 +19118,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 88.9 44.45 0)
+		(at 80.01 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18998,7 +19129,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc9b9dc6-5d44-4c6a-b17a-d0b9c03ed9dd")
 		(property "Reference" "C1"
-			(at 91.44 43.1862 0)
+			(at 82.55 43.1862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19009,7 +19140,7 @@
 			)
 		)
 		(property "Value" "1uF/25V(10%)"
-			(at 91.44 45.7262 0)
+			(at 82.55 45.7262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19020,7 +19151,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19031,7 +19162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19042,7 +19173,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19053,7 +19184,7 @@
 			)
 		)
 		(property "Vendor" "Mouser Electronics"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19064,7 +19195,7 @@
 			)
 		)
 		(property "Vendor Part Number" "603-CC603KRX5R8BB105"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19075,7 +19206,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19086,7 +19217,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
-			(at 88.9 44.45 0)
+			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20136,7 +20267,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 88.9 34.29 0)
+		(at 80.01 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20147,7 +20278,7 @@
 		(fields_autoplaced yes)
 		(uuid "f8e26129-6fb2-4c5a-8b8a-a58800446eb1")
 		(property "Reference" "#PWR09"
-			(at 88.9 38.1 0)
+			(at 80.01 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20158,7 +20289,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 88.9 29.21 0)
+			(at 80.01 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20168,7 +20299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 34.29 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20179,7 +20310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 34.29 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20190,7 +20321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 88.9 34.29 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20594,7 +20725,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 182.88 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -20605,7 +20736,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "SAM1112-32-ND"
+			(at 182.88 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec Inc."
+			(at 182.88 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-132-T-A"
 			(at 182.88 181.61 0)
 			(hide yes)
 			(show_name no)
