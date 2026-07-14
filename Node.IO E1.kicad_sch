@@ -11153,7 +11153,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 204.47 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11164,7 +11164,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "262-BMI323"
 			(at 204.47 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14250,7 +14250,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 19.05 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -14261,7 +14261,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "2057-25SH-C-02-TR-ND"
+			(at 19.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Adam Tech"
+			(at 19.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "25SH-C-02-TR"
 			(at 19.05 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20181,7 +20203,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "L8050QLT1G"
+		(property "Value" "KSC3265YMTF"
 			(at 152.4 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20192,7 +20214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Node.IO:SOT95P237X111-3N"
 			(at 210.82 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20225,7 +20247,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20236,7 +20258,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "KSC3265YMTFCT-ND"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "KSC3265YMTF"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20444,7 +20488,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "L8050QLT1G"
+		(property "Value" "KSC3265YMTF"
 			(at 152.4 219.7101 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20455,7 +20499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Node.IO:SOT95P237X111-3N"
 			(at 210.82 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -20488,7 +20532,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -20499,7 +20543,29 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "KSC3265YMTFCT-ND"
+			(at 147.32 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "KSC3265YMTF"
+			(at 147.32 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
