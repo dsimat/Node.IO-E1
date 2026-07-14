@@ -11004,7 +11004,7 @@
 				)
 			)
 		)
-		(property "Value" "0/25V(1%)"
+		(property "Value" "0(1%)"
 			(at 100.33 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11996,7 +11996,7 @@
 				)
 			)
 		)
-		(property "Value" "0/25V(1%)"
+		(property "Value" "0(1%)"
 			(at 100.33 182.626 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13296,7 +13296,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47.5K/25V(1%)"
+		(property "Value" "47.5K(1%)"
 			(at 19.05 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13634,7 +13634,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K/25V(1%)"
+		(property "Value" "4.7K(1%)"
 			(at 233.68 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14761,7 +14761,7 @@
 				)
 			)
 		)
-		(property "Value" "10K/25V(1%)"
+		(property "Value" "10K(1%)"
 			(at 121.92 218.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16733,7 +16733,7 @@
 				)
 			)
 		)
-		(property "Value" "10K/25V(1%)"
+		(property "Value" "10K(1%)"
 			(at 121.92 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17205,7 +17205,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K/25V(1%)"
+		(property "Value" "10K(1%)"
 			(at 184.15 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17331,7 +17331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22.1K/25V(1%)"
+		(property "Value" "22.1K(1%)"
 			(at 19.05 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17590,7 +17590,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K/25V(1%)"
+		(property "Value" "4.7K(1%)"
 			(at 191.008 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19001,7 +19001,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K/25V(1%)"
+		(property "Value" "1K(1%)"
 			(at 50.8 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19768,7 +19768,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "330/25V(1%)"
+		(property "Value" "330(1%)"
 			(at 156.21 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19872,7 +19872,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K/25V(1%)"
+		(property "Value" "10K(1%)"
 			(at 182.88 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
