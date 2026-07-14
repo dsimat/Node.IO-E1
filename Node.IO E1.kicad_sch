@@ -11113,7 +11113,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 100.33 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -11124,7 +11124,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "311-0.0GRCT-ND"
 			(at 100.33 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -11136,6 +11136,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 100.33 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 100.33 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603JR-070RL"
+			(at 100.33 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 100.33 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -12149,7 +12182,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 100.33 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -12160,7 +12193,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "311-0.0GRCT-ND"
 			(at 100.33 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -12172,6 +12205,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 100.33 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 100.33 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603JR-070RL"
+			(at 100.33 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 100.33 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -13582,7 +13648,7 @@
 				)
 			)
 		)
-		(property "Power" "100 mW"
+		(property "Power" "0.1W"
 			(at 16.51 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13909,7 +13975,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 231.14 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13920,7 +13986,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "RMCF0603FT4K70CT-ND"
 			(at 231.14 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13932,6 +13998,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RMCF0603FT4K70"
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 231.14 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -15190,6 +15289,17 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 121.92 220.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 121.92 220.98 90)
 			(hide yes)
 			(show_name no)
@@ -17249,6 +17359,17 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 121.92 203.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd8b5051-0d23-435f-8beb-27c315baa3c0")
 		)
@@ -17733,6 +17854,17 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b42e2659-3981-4267-9494-f4a4d37dd673")
 		)
@@ -18118,7 +18250,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18129,7 +18261,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "RMCF0603FT4K70CT-ND"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18141,6 +18273,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 205.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 205.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RMCF0603FT4K70"
+			(at 205.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -19639,7 +19804,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 48.26 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -19650,7 +19815,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "541-1.00KHCT-ND"
 			(at 48.26 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -19662,6 +19827,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 48.26 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 48.26 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW06031K00FKEA"
+			(at 48.26 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 48.26 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -20450,7 +20648,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 153.67 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20461,7 +20659,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "311-330HRCT-ND"
 			(at 153.67 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20473,6 +20671,39 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 153.67 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 153.67 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603FR-07330RL"
+			(at 153.67 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 153.67 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20610,6 +20841,17 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 180.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 180.34 273.05 0)
 			(hide yes)
 			(show_name no)
