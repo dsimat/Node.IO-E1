@@ -7122,7 +7122,7 @@
 		)
 		(uuid "8e8581e2-767c-4c39-b01c-4910a916b7b5")
 	)
-	(text "CD Card for Storage"
+	(text "SD Card for Storage"
 		(exclude_from_sim no)
 		(at 339.598 114.3 0)
 		(effects
