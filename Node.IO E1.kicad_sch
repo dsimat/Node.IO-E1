@@ -14164,7 +14164,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 110.49 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14175,7 +14175,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "511-LDL1117S33R"
 			(at 110.49 41.91 0)
 			(hide yes)
 			(show_name no)
