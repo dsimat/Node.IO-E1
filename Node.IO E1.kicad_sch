@@ -9925,7 +9925,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/25V(20%)"
+		(property "Value" "10uF"
 			(at 201.93 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9980,7 +9980,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" "490-10748-1-ND"
+		(property "Vendor Part Number" "2571-GMC10X5R106K25NTTR-ND"
 			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9991,7 +9991,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Cal-Chip Electronics, Inc."
 			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10002,7 +10002,40 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61E106MA73L"
+		(property "Manufacturer Part Number" "GMC10X5R106K25NT"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
 			(at 199.39 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10567,7 +10600,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 76.2 156.2162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10645,6 +10678,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 73.66 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11004,7 +11070,7 @@
 				)
 			)
 		)
-		(property "Value" "0(1%)"
+		(property "Value" "0"
 			(at 100.33 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11059,6 +11125,17 @@
 			)
 		)
 		(property "Vendor Part Number" ""
+			(at 100.33 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 100.33 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -11872,7 +11949,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 389.89 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11960,6 +12037,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 387.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 387.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
+			(at 387.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "322dbc06-8272-44ee-b939-ec07a2189efb")
 		)
@@ -11996,7 +12106,7 @@
 				)
 			)
 		)
-		(property "Value" "0(1%)"
+		(property "Value" "0"
 			(at 100.33 182.626 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12061,6 +12171,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 100.33 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "807f2199-2618-4434-b7c9-593e266cecf3")
 		)
@@ -12099,7 +12220,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 383.54 153.6762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12187,6 +12308,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 381 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 381 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
+			(at 381 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2fc9fd3b-7070-40c7-a632-6054f1602db7")
 		)
@@ -12225,7 +12379,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 199.39 114.3062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12303,6 +12457,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 196.85 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13296,7 +13483,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47.5K(1%)"
+		(property "Value" "47.5K"
 			(at 19.05 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13340,7 +13527,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "Mouser Electronics"
 			(at 16.51 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13351,7 +13538,51 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "603-AF0603FR-0747K5L"
+			(at 16.51 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 16.51 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 16.51 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "AF0603FR-0747K5L"
+			(at 16.51 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100 mW"
 			(at 16.51 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13634,7 +13865,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K(1%)"
+		(property "Value" "4.7K"
 			(at 233.68 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13690,6 +13921,17 @@
 			)
 		)
 		(property "Vendor Part Number" ""
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 231.14 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13894,7 +14136,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 50.8 270.5162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13972,6 +14214,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 48.26 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 48.26 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 48.26 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 48.26 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -14510,7 +14785,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/25V(10%)"
+		(property "Value" "1uF"
 			(at 184.15 219.7162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14598,6 +14873,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 181.61 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 181.61 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 181.61 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "52a757e6-d808-4d6b-ae94-3679b34b4596")
 		)
@@ -14636,7 +14944,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF/25V(10%)"
+		(property "Value" "4.7uF"
 			(at 135.89 44.4562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14724,6 +15032,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 133.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 133.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 133.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7decae84-6fa8-4244-a5c7-5ec20ed60b21")
 		)
@@ -14761,7 +15102,7 @@
 				)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K"
 			(at 121.92 218.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14838,6 +15179,17 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
+			(at 121.92 220.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 121.92 220.98 90)
 			(hide yes)
 			(show_name no)
@@ -15198,7 +15550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 365.76 46.9962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15276,6 +15628,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 363.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 363.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 363.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 363.22 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -15942,7 +16327,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 220.98 185.4262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16020,6 +16405,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 218.44 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -16733,7 +17151,7 @@
 				)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K"
 			(at 121.92 200.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16810,6 +17228,17 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
+			(at 121.92 203.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 121.92 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -17205,7 +17634,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K"
 			(at 184.15 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17293,6 +17722,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b42e2659-3981-4267-9494-f4a4d37dd673")
 		)
@@ -17331,7 +17771,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22.1K(1%)"
+		(property "Value" "22.1K"
 			(at 19.05 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17375,7 +17815,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "DigiKey"
 			(at 16.51 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -17386,7 +17826,51 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "311-22.1KHRCT-ND"
+			(at 16.51 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 16.51 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 16.51 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603FR-0722K1L"
+			(at 16.51 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
 			(at 16.51 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -17590,7 +18074,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K(1%)"
+		(property "Value" "4.7K"
 			(at 191.008 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17656,6 +18140,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 205.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4da31b9-3784-4e12-bfeb-b26688619541")
 		)
@@ -17694,7 +18189,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 248.92 95.2562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17782,6 +18277,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
+			(at 246.38 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6a6d69d7-4359-4dd2-acc9-5dd588e31849")
 		)
@@ -17820,7 +18348,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/25V(10%)"
+		(property "Value" "1uF"
 			(at 40.64 194.3162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17898,6 +18426,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
+			(at 38.1 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 38.1 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 38.1 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -18280,7 +18841,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF/25V(10%)"
+		(property "Value" "4.7uF"
 			(at 99.06 156.2162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18358,6 +18919,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "GRT188C81E475KE13D"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 96.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X6S"
 			(at 96.52 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19001,7 +19595,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K(1%)"
+		(property "Value" "1K"
 			(at 50.8 167.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19057,6 +19651,17 @@
 			)
 		)
 		(property "Vendor Part Number" ""
+			(at 48.26 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 48.26 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -19183,7 +19788,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF/25V(10%)"
+		(property "Value" "1uF"
 			(at 82.55 45.7262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19261,6 +19866,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603KRX5R8BB105"
+			(at 80.01 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 80.01 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 80.01 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
 			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19768,7 +20406,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "330(1%)"
+		(property "Value" "330"
 			(at 156.21 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19834,6 +20472,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 153.67 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1dc975d-a37d-4888-b95f-613166308685")
 		)
@@ -19872,7 +20521,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K(1%)"
+		(property "Value" "10K"
 			(at 182.88 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19950,6 +20599,17 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CRT0603ADY-1002ELF"
+			(at 180.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
 			(at 180.34 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -20099,7 +20759,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF/25V(10%)"
+		(property "Value" "0.1uF"
 			(at 100.33 269.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20177,6 +20837,39 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CC0603ZRY5V8BB104"
+			(at 97.79 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 97.79 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 97.79 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "Y5V"
 			(at 97.79 267.97 0)
 			(hide yes)
 			(show_name no)
