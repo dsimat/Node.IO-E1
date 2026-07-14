@@ -7047,7 +7047,7 @@
 		)
 		(uuid "1c764f6d-6d8e-4760-8724-7e8585b5e3fc")
 	)
-	(text "Power Section"
+	(text "Power"
 		(exclude_from_sim no)
 		(at 89.916 18.796 0)
 		(effects
