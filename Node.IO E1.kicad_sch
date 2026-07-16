@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Node.IO E1")
-		(date "2026-07-14")
+		(date "2026-07-15")
 		(rev "0.1")
 		(company "PCBMentor")
 		(comment 4 "Student: Dimitrios Simatos")
@@ -21160,7 +21160,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "KSC3265YMTF"
+		(property "Value" "L8050QLT1G"
 			(at 152.4 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21171,7 +21171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Node.IO:SOT95P237X111-3N"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 210.82 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21204,7 +21204,7 @@
 				)
 			)
 		)
-		(property "Vendor" "DigiKey"
+		(property "Vendor" "LCSC"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21215,7 +21215,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" "KSC3265YMTFCT-ND"
+		(property "Vendor Part Number" "C49581"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21226,7 +21226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KSC3265YMTF"
+		(property "Manufacturer Part Number" "L8050QLT1G"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21237,7 +21237,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "LRC"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21445,7 +21456,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "KSC3265YMTF"
+		(property "Value" "L8050QLT1G"
 			(at 152.4 219.7101 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21456,7 +21467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Node.IO:SOT95P237X111-3N"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 210.82 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -21489,7 +21500,7 @@
 				)
 			)
 		)
-		(property "Vendor" "DigiKey"
+		(property "Vendor" "LCSC"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -21500,7 +21511,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" "KSC3265YMTFCT-ND"
+		(property "Vendor Part Number" "C49581"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -21511,7 +21522,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KSC3265YMTF"
+		(property "Manufacturer Part Number" "L8050QLT1G"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -21522,7 +21533,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "LRC"
+			(at 147.32 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
 			(at 147.32 220.98 0)
 			(hide yes)
 			(show_name no)
