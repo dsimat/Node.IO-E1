@@ -20,11 +20,6 @@ fp-info-cache
 # KiCad internal file history
 .history/
 
-# Legacy KiCad files (safe to ignore if present)
-*.net
-*.xml
-
-
 # ================================
 # Generated Fabrication Outputs
 # ================================
@@ -40,29 +35,29 @@ fp-info-cache
 *.gm1
 *.gko
 *.gm2
-*.gp*
 *.pho
 *.drl
 *.drd
-*.map
-*.rpt
-*.ps
-# *.pdf
-*.svg
-*.dxf
 *.gerber
 
 # IPC-2581 and ODB++ exports
 *.ipc
 *.ipc2581
-*.tgz
 
-# Pick-and-place and position files
-*.pos
-*.csv
-
-# Fabrication packages
-*.zip
+# Other generated fabrication/assembly exports in fab/ only.
+# These extensions can also be legitimate source files elsewhere.
+/fab/**/*.net
+/fab/**/*.xml
+/fab/**/*.gp*
+/fab/**/*.map
+/fab/**/*.rpt
+/fab/**/*.ps
+/fab/**/*.svg
+/fab/**/*.dxf
+/fab/**/*.tgz
+/fab/**/*.pos
+/fab/**/*.csv
+/fab/**/*.zip
 
 
 # ================================
@@ -70,11 +65,11 @@ fp-info-cache
 # ================================
 
 # Generated outputs
-exports/
-releases/
+/exports/
+/releases/
 
-# Keep fabrication configuration files
-!fab/*.gbrjob
+# Keep the intentionally tracked Gerber job manifest
+!/fab/*.gbrjob
 
 
 # ================================
