@@ -627,7 +627,7 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Manufacturer",
           "name": "Manufacturer",
           "show": true
@@ -645,7 +645,7 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Manufacturer Part Number",
           "name": "Manufacturer Part Number",
           "show": true

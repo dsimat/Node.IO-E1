@@ -155,7 +155,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "exports/drill/")
+			(outputdirectory "exports/gerbers/")
 		)
 	)
 	(footprint "Node.IO:UJ20-C-H-G-SMT-1A-P16-TR"
@@ -1277,7 +1277,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "LCSC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1290,7 +1290,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "C49581"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1303,7 +1303,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "L8050QLT1G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1316,12 +1316,24 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "LRC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ef67ac8-6e08-4b21-9086-66f1d4e28f0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 0 0 -90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "917a3c0c-5d06-5f28-b8c4-d68f66838d9c")
 			(effects
 				(font
 					(size 1 1)
@@ -11856,7 +11868,7 @@
 				)
 			)
 		)
-		(property "Vendor" ""
+		(property "Vendor" "LCSC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11869,7 +11881,7 @@
 				)
 			)
 		)
-		(property "Vendor Part Number" ""
+		(property "Vendor Part Number" "C49581"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11882,7 +11894,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "L8050QLT1G"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11895,12 +11907,24 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "LRC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cb5c9572-c7b1-495c-abbe-c84b27e02f4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f23141bb-bc4a-5d34-b74a-1d9b7ef5a717")
 			(effects
 				(font
 					(size 1 1)

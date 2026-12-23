@@ -7,7 +7,7 @@
     (property "Value" "UJ20-C-H-G-SMT-1A-P16-TR" (id 1) (at -7.62 -25.4 0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Footprint" "UJ20-C-H-G-SMT-1A-P16-TR:SAMESKY_UJ20-C-H-G-SMT-1A-P16-TR" (id 2) (at 0 0 0)
+    (property "Footprint" "Node.IO:UJ20-C-H-G-SMT-1A-P16-TR" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "MF" "Same Sky (Formerly CUI Devices)" (id 4) (at 0 0 0)

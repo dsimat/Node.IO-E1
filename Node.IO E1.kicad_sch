@@ -1869,7 +1869,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "1571563-2:SW_1571563-2"
+			(property "Footprint" "Node.IO:SW_1571563-2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2216,7 +2216,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "1N5819HW-7-F:SOD3715X145N"
+			(property "Footprint" "Node.IO:SOD3715X145N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2586,7 +2586,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "BME688:IC_BME688"
+			(property "Footprint" "Node.IO:BME688"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2941,7 +2941,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "BMI323"
+			(property "Footprint" "Node.IO:BMI323"
 				(at 26.67 -87.3 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3334,7 +3334,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "ESP32-C3-MINI-1-N4:XCVR_ESP32-C3-MINI-1-N4"
+			(property "Footprint" "Node.IO:XCVR_ESP32-C3-MINI-1-N4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4687,7 +4687,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LDL1117S33R:SOT230P700X180-4N"
+			(property "Footprint" "Node.IO:SOT230P700X180-4N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4985,7 +4985,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "MEM2085-00-115-00-A_REV0.2:GCT_MEM2085-00-115-00-A_REV0.2"
+			(property "Footprint" "Node.IO:GCT_MEM2085-00-115-00-A_REV0.2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5561,7 +5561,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "UJ20-C-H-G-SMT-1A-P16-TR:SAMESKY_UJ20-C-H-G-SMT-1A-P16-TR"
+			(property "Footprint" "Node.IO:UJ20-C-H-G-SMT-1A-P16-TR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

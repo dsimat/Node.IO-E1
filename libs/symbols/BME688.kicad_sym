@@ -7,7 +7,7 @@
     (property "Value" "BME688" (id 1) (at -10.16 -12.7 0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Footprint" "BME688:IC_BME688" (id 2) (at 0 0 0)
+    (property "Footprint" "Node.IO:BME688" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "MF" "Bosch Sensortec" (id 4) (at 0 0 0)

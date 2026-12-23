@@ -7,7 +7,7 @@
     (property "Value" "LDL1117S33R" (id 1) (at -10.16 -10.16 0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Footprint" "LDL1117S33R:SOT230P700X180-4N" (id 2) (at 0 0 0)
+    (property "Footprint" "Node.IO:SOT230P700X180-4N" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "MF" "STMicroelectronics" (id 4) (at 0 0 0)

@@ -7,7 +7,7 @@
     (property "Value" "1571563-2" (id 1) (at -2.54 -2.54 0)
       (effects (font (size 1.27 1.27)) (justify top left))
     )
-    (property "Footprint" "1571563-2:SW_1571563-2" (id 2) (at 0 0 0)
+    (property "Footprint" "Node.IO:SW_1571563-2" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "Comment" "1571563-2" (id 4) (at 0 0 0)
